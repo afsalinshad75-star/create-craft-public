@@ -2,7 +2,11 @@
 
 **CREATE CRAFT** is a Procreate-style digital drawing and painting app for Android, built with **Flutter**. It is designed for illustrators, animators, and creators who want a powerful, touch-first studio on their phone or tablet — from first sketch to finished artwork, animation, and 3D painting.
 
-> This is the public repository for CREATE CRAFT. The source archive is included as `create-craft-source.zip`. The APK is available through the private repository release / coming soon.
+> This is the public repository for CREATE CRAFT. Download the Android APK from the [Releases](https://github.com/afsalinshad75-star/create-craft-public/releases) page.
+
+## Download
+
+Get the latest APK (`app-arm64-v8a-release.apk`, for 64-bit ARM Android devices) from [Releases](https://github.com/afsalinshad75-star/create-craft-public/releases), then install it on your device.
 
 ## Features
 
@@ -46,18 +50,6 @@
 - **Flutter** (Dart) — Android app
 - **Supabase** — backend and live cloud sync
 - **Google Sign-In** — authentication
-
-## Getting Started
-
-1. Download and unzip `create-craft-source.zip` from this repository.
-2. Open the project with the Flutter SDK installed.
-3. Run `flutter pub get` to fetch dependencies.
-4. Configure your own Supabase and Google Sign-In credentials.
-5. Run `flutter run` on a connected Android device or emulator.
-
-## APK
-
-The installable APK is not included in this public repository. It is available through the private repository release / coming soon.
 
 ## Author
 
